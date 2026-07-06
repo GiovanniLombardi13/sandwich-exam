@@ -151,6 +151,7 @@ function Database(dbname) {
 
       sizeCounts[size] = (sizeCounts[size] || 0) + quantity;
 
+      // Server price calculation
       const extraIngredients = Math.max(0, ingredientIds.length - sizeData.maxIngredients);
       const unitPrice = Math.round(sizeData.price * (1 + extraIngredients * 0.30) * 100) / 100;
 
